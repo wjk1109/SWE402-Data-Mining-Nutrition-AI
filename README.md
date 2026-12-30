@@ -19,7 +19,6 @@ Full-stack AI application combining predictive data mining, Retrieval-Augmented 
 ├── frontend/                    # Streamlit 3-tab web application & Dockerfile
 ├── data_mining_and_modeling/    # Open Food Facts dataset, Jupyter notebook, 9 EDA/model figures, trained model & metrics
 ├── rag_evaluation/              # Automated 6-question RAG evaluation script & evaluation reports
-├── demo_assets/                 # Sample nutrition-label images & end-to-end demo prompts
 ├── tests/                       # Full-stack integration test suite
 ├── docker-compose.yml           # Single-command deployment (MongoDB 7 + FastAPI + Streamlit)
 ├── .dockerignore                # Excludes secrets & local caches from Docker image builds
