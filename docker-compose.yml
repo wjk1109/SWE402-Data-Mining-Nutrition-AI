@@ -1,0 +1,51 @@
+name: nutriscore-ai
+
+services:
+  mongodb:
+    image: mongo:7
+    container_name: nutriscore-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    image: ${DOCKERHUB_USERNAME:-jkkk1}/nutriscore-backend:latest
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: nutriscore-backend
+    restart: unless-stopped
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - MONGODB_URI=mongodb://mongodb:27017
+      - MONGODB_DB=${MONGODB_DB:-food_nutrition_ai}
+
+  frontend:
+    image: ${DOCKERHUB_USERNAME:-jkkk1}/nutriscore-frontend:latest
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: nutriscore-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "8501:8501"
+    environment:
+      - API_BASE_URL=http://backend:8000
+
+volumes:
+  mongo_data:

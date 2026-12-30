@@ -1,0 +1,9 @@
+# Never bake secrets or local runtime artifacts into Docker images
+.env
+*.env
+!.env.example
+__pycache__/
+*.pyc
+backend/local_store/
+.git/
+.venv/

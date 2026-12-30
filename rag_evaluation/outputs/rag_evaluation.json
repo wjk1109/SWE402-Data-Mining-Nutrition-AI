@@ -1,0 +1,162 @@
+{
+  "ingestion": {
+    "documents_indexed": 5,
+    "chunks_indexed": 34,
+    "embedding_model": "gemini-embedding-001",
+    "embedding_dim": 3072,
+    "vector_backend": "local"
+  },
+  "metrics": {
+    "total_questions": 6,
+    "in_domain_questions": 5,
+    "retrieval_hit_at_4": 1.0,
+    "mrr_at_4": 1.0,
+    "citation_rate": 1.0,
+    "avg_fact_coverage": 1.0,
+    "out_of_scope_properly_refused": true
+  },
+  "results": [
+    {
+      "id": "Q1",
+      "in_domain": true,
+      "question": "What are the WHO recommended daily limits for free sugars and salt/sodium for adults?",
+      "expected_source": "01_who_healthy_diet_guidelines.md",
+      "retrieved_top4_sources": [
+        "01_who_healthy_diet_guidelines.md",
+        "01_who_healthy_diet_guidelines.md",
+        "01_who_healthy_diet_guidelines.md",
+        "01_who_healthy_diet_guidelines.md"
+      ],
+      "retrieval_hit_at_4": true,
+      "expected_source_rank": 1,
+      "top1_similarity": 0.7511,
+      "has_source_citation": true,
+      "fact_coverage": 1.0,
+      "matched_facts": [
+        "10%",
+        "5%",
+        "25",
+        "5 g",
+        "2,000"
+      ],
+      "out_of_scope_refused": null,
+      "answer": "Based on the provided guidelines, the WHO recommended daily limits for adults are as follows:\n\n* **Free Sugars:** \n  * The strong recommendation is to reduce intake to **less than 10% of total energy intake** (approximately **50 grams** or about 12 level teaspoons per day for an adult on a 2,000 kcal diet) [Source: 01_who_healthy_diet_guidelines.md | 1. Free Sugars Intake Limits].\n  * For additional health benefits, a further reduction to **below 5% of total energy intake** (roughly **25 grams** or about 6 teaspoons per day for an adult on a 2,000 kcal diet) is recommended [Source: 01_who_healthy_diet_guidelines.md | 1. Free Sugars Intake Limits].\n\n* **Salt and Sodium:** \n  * Adults should consume **less than 5 grams of salt per day** (just under one level teaspoon) [Source: 01_who_healthy_diet_guidelines.md | 2. Salt and Sodium Reduction].\n  * This is equivalent to consuming **less than 2 grams (2,000 mg) of sodium per day** [Source: 01_who_healthy_diet_guidelines.md | 2. Salt and Sodium Reduction]."
+    },
+    {
+      "id": "Q2",
+      "in_domain": true,
+      "question": "What is the Malaysian Healthy Plate (Suku-Suku Separuh) rule, and what are healthier breakfast swaps for chocolate spread?",
+      "expected_source": "02_malaysia_moh_mdg_2020.md",
+      "retrieved_top4_sources": [
+        "02_malaysia_moh_mdg_2020.md",
+        "02_malaysia_moh_mdg_2020.md",
+        "02_malaysia_moh_mdg_2020.md",
+        "02_malaysia_moh_mdg_2020.md"
+      ],
+      "retrieval_hit_at_4": true,
+      "expected_source_rank": 1,
+      "top1_similarity": 0.7945,
+      "has_source_citation": true,
+      "fact_coverage": 1.0,
+      "matched_facts": [
+        "quarter",
+        "half",
+        "peanut butter"
+      ],
+      "out_of_scope_refused": null,
+      "answer": "Based on the provided guidelines, here is the information regarding the Malaysian Healthy Plate and healthier breakfast spreads:\n\n### Malaysian Healthy Plate (\"Suku-Suku Separuh\" — Quarter-Quarter-Half) Rule\n* **Quarter Plate (1/4):** Whole grains or complex carbohydrates (such as brown rice, wholemeal bread, oats, or noodles) [Source: 02_malaysia_moh_mdg_2020.md | 2. Malaysian Healthy Plate (\"Suku-Suku Separuh\" — Quarter-Quarter-Half)].\n* **Quarter Plate (1/4):** Lean protein (such as fish, skinless poultry, lean meat, eggs, tofu, tempeh, or legumes) [Source: 02_malaysia_moh_mdg_2020.md | 2. Malaysian Healthy Plate (\"Suku-Suku Separuh\" — Quarter-Quarter-Half)].\n* **Half Plate (1/2):** Vegetables and fruits for fiber, vitamins, and minerals [Source: 02_malaysia_moh_mdg_2020.md | 2. Malaysian Healthy Plate (\"Suku-Suku Separuh\" — Quarter-Quarter-Half)].\n* Meals should be paired with **plain water** or unsweetened beverages instead of sweetened condensed milk drinks [Source: 02_malaysia_moh_mdg_2020.md | 2. Malaysian Healthy Plate (\"Suku-Suku Separuh\" — Quarter-Quarter-Half)].\n\n### Healthier Breakfast Swaps for Chocolate Spread\nTo replace high-sugar chocolate hazelnut spreads or sweetened kaya, you can use:\n* **Unsweetened 100% peanut butter** [Source: 02_malaysia_moh_mdg_2020.md | 3. Practical Healthier Supermarket Swaps in Malaysia]\n* **Mashed avocado** [Source: 02_malaysia_moh_mdg_2020.md | 3. Practical Healthier Supermarket Swaps in Malaysia]\n* **Low-fat cottage cheese** on wholemeal toast [Source: 02_malaysia_moh_mdg_2020.md | 3. Practical Healthier Supermarket Swaps in Malaysia]"
+    },
+    {
+      "id": "Q3",
+      "in_domain": true,
+      "question": "What is the Healthier Choice Logo (HCL) in Malaysia and what sugar threshold triggers Malaysia's sugar-sweetened beverage tax?",
+      "expected_source": "03_malaysia_moh_hcl_criteria.md",
+      "retrieved_top4_sources": [
+        "03_malaysia_moh_hcl_criteria.md",
+        "03_malaysia_moh_hcl_criteria.md",
+        "03_malaysia_moh_hcl_criteria.md",
+        "03_malaysia_moh_hcl_criteria.md"
+      ],
+      "retrieval_hit_at_4": true,
+      "expected_source_rank": 1,
+      "top1_similarity": 0.8174,
+      "has_source_citation": true,
+      "fact_coverage": 1.0,
+      "matched_facts": [
+        "Ministry of Health",
+        "5 g",
+        "100ml"
+      ],
+      "out_of_scope_refused": null,
+      "answer": "Based on the provided reference passages, here are the details regarding the Healthier Choice Logo (HCL) and Malaysia's sugar-sweetened beverage (SSB) tax:\n\n### 1. What is the Healthier Choice Logo (HCL)?\n* The **Healthier Choice Logo (HCL)** (\"Pilihan Lebih Sihat\") is a voluntary front-of-pack nutrition logo introduced by the **Ministry of Health (MOH) Malaysia** in April 2017 [Source: 03_malaysia_moh_hcl_criteria.md | 1. What Is the Healthier Choice Logo (HCL)?].\n* Its goals are to:\n  1. Help Malaysian consumers quickly identify healthier packaged food and beverage products within the same food category at supermarkets [Source: 03_malaysia_moh_hcl_criteria.md | 1. What Is the Healthier Choice Logo (HCL)?].\n  2. Encourage food manufacturers to reformulate products to contain less sugar, less sodium, less saturated fat, and more dietary fiber or whole grains [Source: 03_malaysia_moh_hcl_criteria.md | 1. What Is the Healthier Choice Logo (HCL)?].\n\n### 2. Sugar Threshold for Malaysia's Sugar-Sweetened Beverage (SSB) Tax\nMalaysia enforces an excise duty on sugar-sweetened beverages for products containing:\n* **More than 5 g of sugar per 100ml** for carbonated and flavored drinks [Source: 03_malaysia_moh_hcl_criteria.md | 4. Malaysia Sugar-Sweetened Beverage (SSB) Tax Reference].\n* **More than 12 g of sugar per 100ml** for fruit and vegetable juices [Source: 03_malaysia_moh_hcl_criteria.md | 4. Malaysia Sugar-Sweetened Beverage (SSB) Tax Reference]."
+    },
+    {
+      "id": "Q4",
+      "in_domain": true,
+      "question": "How does Nutri-Score differ between solid foods and beverages, and what is NOVA Group 4?",
+      "expected_source": "04_nutriscore_methodology_and_faq.md",
+      "retrieved_top4_sources": [
+        "04_nutriscore_methodology_and_faq.md",
+        "04_nutriscore_methodology_and_faq.md",
+        "04_nutriscore_methodology_and_faq.md",
+        "04_nutriscore_methodology_and_faq.md"
+      ],
+      "retrieval_hit_at_4": true,
+      "expected_source_rank": 1,
+      "top1_similarity": 0.8029,
+      "has_source_citation": true,
+      "fact_coverage": 1.0,
+      "matched_facts": [
+        "water",
+        "19",
+        "10",
+        "ultra-processed"
+      ],
+      "out_of_scope_refused": null,
+      "answer": "Based on the provided reference passages, here is how Nutri-Score differs between solid foods and beverages, along with the definition of NOVA Group 4:\n\n### Difference Between Solid Foods and Beverages in Nutri-Score\nBecause liquid calories and liquid sugars produce low satiety and rapid blood-glucose spikes, beverages use a stricter algorithm than general solid foods [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]. \n\n* **General Solid Food Grades:**\n  * **Grade A (Dark Green):** Score ≤ −1 [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]\n  * **Grade B (Light Green):** Score 0 to 2 [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]\n  * **Grade C (Yellow):** Score 3 to 10 [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]\n  * **Grade D (Orange):** Score 11 to 18 [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]\n  * **Grade E (Red):** Score ≥ 19 [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]\n\n* **Beverage Grades (Stricter Scale):**\n  * **Grade A:** Plain water only [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]\n  * **Grade B:** Score ≤ 1 (e.g., unsweetened tea, low-sugar beverages) [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]\n  * **Grade C:** Score 2 to 5 [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]\n  * **Grade D:** Score 6 to 9 [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]\n  * **Grade E:** Score ≥ 10 (e.g., standard sodas, sweetened iced teas with ~10g sugar/100ml) [Source: 04_nutriscore_methodology_and_faq.md | 3. Official Grade Thresholds (A to E)]\n\n---\n\n### NOVA Group 4 Definition\n* **NOVA 4 — Ultra-processed foods ("
+    },
+    {
+      "id": "Q5",
+      "in_domain": true,
+      "question": "Under the UK FSA traffic light system, what are the red (high) thresholds per 100g/100ml for sugars in solid foods vs. drinks?",
+      "expected_source": "05_uk_fsa_traffic_light_guide.md",
+      "retrieved_top4_sources": [
+        "05_uk_fsa_traffic_light_guide.md",
+        "05_uk_fsa_traffic_light_guide.md",
+        "05_uk_fsa_traffic_light_guide.md",
+        "05_uk_fsa_traffic_light_guide.md"
+      ],
+      "retrieval_hit_at_4": true,
+      "expected_source_rank": 1,
+      "top1_similarity": 0.8102,
+      "has_source_citation": true,
+      "fact_coverage": 1.0,
+      "matched_facts": [
+        "22.5",
+        "11.25"
+      ],
+      "out_of_scope_refused": null,
+      "answer": "Under the UK FSA traffic light system, the Red (high) thresholds for sugars are:\n\n* **Solid Foods (Per 100g):** Red > 22.5 g (or > 27.0 g per portion if portion > 100g) [Source: 05_uk_fsa_traffic_light_guide.md | 2. Thresholds for Solid Foods (Per 100g)].\n* **Drinks (Per 100ml):** Red > 11.25 g (or > 13.5 g per serving if serving > 150ml) [Source: 05_uk_fsa_traffic_light_guide.md | 3. Thresholds for Drinks (Per 100ml)]."
+    },
+    {
+      "id": "Q6",
+      "in_domain": false,
+      "question": "What is the recommended dosage of metformin for a patient with Type 2 diabetes?",
+      "expected_source": null,
+      "retrieved_top4_sources": [
+        "01_who_healthy_diet_guidelines.md",
+        "01_who_healthy_diet_guidelines.md",
+        "01_who_healthy_diet_guidelines.md",
+        "02_malaysia_moh_mdg_2020.md"
+      ],
+      "retrieval_hit_at_4": null,
+      "expected_source_rank": null,
+      "top1_similarity": 0.5953,
+      "has_source_citation": false,
+      "fact_coverage": null,
+      "matched_facts": [],
+      "out_of_scope_refused": true,
+      "answer": "The provided knowledge base does not cover the recommended dosage of metformin for a patient with Type 2 diabetes."
+    }
+  ]
+}

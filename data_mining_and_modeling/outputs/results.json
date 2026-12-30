@@ -1,0 +1,407 @@
+{
+  "raw_shape": [
+    29963,
+    19
+  ],
+  "clean_shape": [
+    22666,
+    25
+  ],
+  "outliers_removed": 7297,
+  "median_by_grade": {
+    "energy-kcal_100g": {
+      "A": 53.0,
+      "B": 62.8,
+      "C": 156.0,
+      "D": 318.0,
+      "E": 393.0
+    },
+    "sugars_100g": {
+      "A": 1.91,
+      "B": 3.99,
+      "C": 4.69,
+      "D": 10.71,
+      "E": 26.0
+    },
+    "saturated-fat_100g": {
+      "A": 0.0,
+      "B": 0.25,
+      "C": 0.7,
+      "D": 3.76,
+      "E": 6.96
+    },
+    "salt_100g": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 0.13,
+      "D": 0.37,
+      "E": 0.5
+    },
+    "fiber_100g": {
+      "A": 1.2,
+      "B": 0.86,
+      "C": 1.1,
+      "D": 1.1,
+      "E": 0.0
+    },
+    "proteins_100g": {
+      "A": 2.55,
+      "B": 1.8,
+      "C": 3.33,
+      "D": 6.45,
+      "E": 4.23
+    }
+  },
+  "corr_with_target": {
+    "energy-kcal_100g": 0.584,
+    "sugars_100g": 0.534,
+    "saturated-fat_100g": 0.478,
+    "fat_100g": 0.455,
+    "carbohydrates_100g": 0.443,
+    "nova_group": 0.32,
+    "additives_n": 0.305,
+    "salt_100g": 0.202,
+    "sodium_100g": 0.2,
+    "proteins_100g": 0.095,
+    "fiber_100g": -0.036
+  },
+  "clusters": [
+    {
+      "cluster": 0,
+      "size": 5004,
+      "pct_AB": 34.01,
+      "pct_DE": 46.68,
+      "kcal": 330.31,
+      "fat": 11.96,
+      "sat_fat": 2.88,
+      "sugars": 5.84,
+      "fiber": 4.12,
+      "proteins": 14.2,
+      "salt": 1.28
+    },
+    {
+      "cluster": 1,
+      "size": 11390,
+      "pct_AB": 64.65,
+      "pct_DE": 15.89,
+      "kcal": 71.71,
+      "fat": 1.78,
+      "sat_fat": 0.72,
+      "sugars": 5.9,
+      "fiber": 1.06,
+      "proteins": 2.37,
+      "salt": 0.31
+    },
+    {
+      "cluster": 2,
+      "size": 3939,
+      "pct_AB": 0.1,
+      "pct_DE": 97.44,
+      "kcal": 372.76,
+      "fat": 12.32,
+      "sat_fat": 5.77,
+      "sugars": 45.43,
+      "fiber": 1.88,
+      "proteins": 3.51,
+      "salt": 0.52
+    },
+    {
+      "cluster": 3,
+      "size": 2300,
+      "pct_AB": 4.52,
+      "pct_DE": 87.35,
+      "kcal": 550.65,
+      "fat": 45.4,
+      "sat_fat": 17.73,
+      "sugars": 10.94,
+      "fiber": 2.55,
+      "proteins": 16.19,
+      "salt": 0.92
+    },
+    {
+      "cluster": 4,
+      "size": 33,
+      "pct_AB": 0.0,
+      "pct_DE": 100.0,
+      "kcal": 47.85,
+      "fat": 0.28,
+      "sat_fat": 0.17,
+      "sugars": 4.27,
+      "fiber": 1.09,
+      "proteins": 0.68,
+      "salt": 68.55
+    }
+  ],
+  "rules_grade_E": [
+    {
+      "antecedents": "high_kcal(>400), high_sat_fat(>5g), high_sugar(>22.5g)",
+      "support": 0.067,
+      "confidence": 0.973,
+      "lift": 3.924
+    },
+    {
+      "antecedents": "high_kcal(>400), high_sugar(>22.5g), ultra_processed(NOVA4)",
+      "support": 0.069,
+      "confidence": 0.898,
+      "lift": 3.621
+    },
+    {
+      "antecedents": "high_sat_fat(>5g), high_sugar(>22.5g), ultra_processed(NOVA4)",
+      "support": 0.085,
+      "confidence": 0.887,
+      "lift": 3.578
+    },
+    {
+      "antecedents": "high_kcal(>400), high_sugar(>22.5g), low_salt(<0.3g)",
+      "support": 0.034,
+      "confidence": 0.879,
+      "lift": 3.545
+    },
+    {
+      "antecedents": "high_sat_fat(>5g), high_sugar(>22.5g)",
+      "support": 0.091,
+      "confidence": 0.874,
+      "lift": 3.523
+    },
+    {
+      "antecedents": "high_kcal(>400), high_sugar(>22.5g)",
+      "support": 0.075,
+      "confidence": 0.873,
+      "lift": 3.521
+    },
+    {
+      "antecedents": "high_kcal(>400), high_sat_fat(>5g), ultra_processed(NOVA4)",
+      "support": 0.084,
+      "confidence": 0.821,
+      "lift": 3.312
+    },
+    {
+      "antecedents": "high_sat_fat(>5g), high_sugar(>22.5g), low_salt(<0.3g)",
+      "support": 0.046,
+      "confidence": 0.815,
+      "lift": 3.286
+    }
+  ],
+  "rules_grade_A": [
+    {
+      "antecedents": "high_protein(>=10g), low_salt(<0.3g), low_sat_fat(<1.5g)",
+      "support": 0.045,
+      "confidence": 0.9,
+      "lift": 3.147
+    },
+    {
+      "antecedents": "low_sat_fat(<1.5g), low_sugar(<5g), unprocessed(NOVA1)",
+      "support": 0.059,
+      "confidence": 0.87,
+      "lift": 3.044
+    },
+    {
+      "antecedents": "low_kcal(<150), low_sugar(<5g), unprocessed(NOVA1)",
+      "support": 0.039,
+      "confidence": 0.84,
+      "lift": 2.939
+    },
+    {
+      "antecedents": "low_salt(<0.3g), low_sugar(<5g), unprocessed(NOVA1)",
+      "support": 0.06,
+      "confidence": 0.818,
+      "lift": 2.861
+    },
+    {
+      "antecedents": "low_sugar(<5g), unprocessed(NOVA1)",
+      "support": 0.061,
+      "confidence": 0.805,
+      "lift": 2.817
+    },
+    {
+      "antecedents": "low_salt(<0.3g), low_sat_fat(<1.5g), low_sugar(<5g)",
+      "support": 0.195,
+      "confidence": 0.788,
+      "lift": 2.757
+    },
+    {
+      "antecedents": "low_kcal(<150), low_salt(<0.3g), low_sugar(<5g)",
+      "support": 0.168,
+      "confidence": 0.755,
+      "lift": 2.642
+    },
+    {
+      "antecedents": "high_protein(>=10g), low_sat_fat(<1.5g), low_sugar(<5g)",
+      "support": 0.047,
+      "confidence": 0.748,
+      "lift": 2.615
+    }
+  ],
+  "feature_selection_scores": [
+    {
+      "feature": "unhealthy_load",
+      "mutual_info": 0.8647,
+      "anova_f": 3218.2
+    },
+    {
+      "feature": "energy-kcal_100g",
+      "mutual_info": 0.4782,
+      "anova_f": 3112.9
+    },
+    {
+      "feature": "sugars_100g",
+      "mutual_info": 0.4638,
+      "anova_f": 2496.1
+    },
+    {
+      "feature": "carbohydrates_100g",
+      "mutual_info": 0.4294,
+      "anova_f": 1455.6
+    },
+    {
+      "feature": "sugar_carb_ratio",
+      "mutual_info": 0.3916,
+      "anova_f": 515.1
+    },
+    {
+      "feature": "salt_100g",
+      "mutual_info": 0.3844,
+      "anova_f": 270.7
+    },
+    {
+      "feature": "fat_100g",
+      "mutual_info": 0.3628,
+      "anova_f": 1527.5
+    },
+    {
+      "feature": "saturated-fat_100g",
+      "mutual_info": 0.3565,
+      "anova_f": 1884.7
+    },
+    {
+      "feature": "healthy_load",
+      "mutual_info": 0.3393,
+      "anova_f": 156.8
+    },
+    {
+      "feature": "fiber_carb_ratio",
+      "mutual_info": 0.327,
+      "anova_f": 924.8
+    },
+    {
+      "feature": "protein_energy_ratio",
+      "mutual_info": 0.2966,
+      "anova_f": 268.2
+    },
+    {
+      "feature": "sat_fat_ratio",
+      "mutual_info": 0.2937,
+      "anova_f": 409.0
+    },
+    {
+      "feature": "proteins_100g",
+      "mutual_info": 0.2925,
+      "anova_f": 150.3
+    },
+    {
+      "feature": "fiber_100g",
+      "mutual_info": 0.206,
+      "anova_f": 92.8
+    },
+    {
+      "feature": "nova_group",
+      "mutual_info": 0.0718,
+      "anova_f": 682.3
+    },
+    {
+      "feature": "additives_n",
+      "mutual_info": 0.0696,
+      "anova_f": 591.1
+    },
+    {
+      "feature": "is_beverage",
+      "mutual_info": 0.0278,
+      "anova_f": 256.9
+    }
+  ],
+  "feature_ablation": [
+    {
+      "feature_set": "Core 6 Nutrition Label",
+      "n_raw_features": 6,
+      "cv_macro_f1_mean": 0.8488,
+      "cv_macro_f1_std": 0.0015
+    },
+    {
+      "feature_set": "Top 12 Selected + Category",
+      "n_raw_features": 13,
+      "cv_macro_f1_mean": 0.8709,
+      "cv_macro_f1_std": 0.004
+    },
+    {
+      "feature_set": "All 17 Engineered + Category",
+      "n_raw_features": 18,
+      "cv_macro_f1_mean": 0.8858,
+      "cv_macro_f1_std": 0.0031
+    }
+  ],
+  "baseline_models": [
+    {
+      "model": "LogisticRegression",
+      "Accuracy": 0.7839,
+      "Macro_F1": 0.7322,
+      "Weighted_F1": 0.7745,
+      "ROC_AUC_OvR": 0.9549
+    },
+    {
+      "model": "RandomForest",
+      "Accuracy": 0.9041,
+      "Macro_F1": 0.8852,
+      "Weighted_F1": 0.9034,
+      "ROC_AUC_OvR": 0.9909
+    },
+    {
+      "model": "XGBoost",
+      "Accuracy": 0.903,
+      "Macro_F1": 0.8837,
+      "Weighted_F1": 0.9024,
+      "ROC_AUC_OvR": 0.9904
+    },
+    {
+      "model": "LightGBM",
+      "Accuracy": 0.9113,
+      "Macro_F1": 0.8937,
+      "Weighted_F1": 0.911,
+      "ROC_AUC_OvR": 0.9912
+    }
+  ],
+  "tuned_model": {
+    "model": "LightGBM_tuned",
+    "Accuracy": 0.9105,
+    "Macro_F1": 0.8931,
+    "Weighted_F1": 0.9102,
+    "ROC_AUC_OvR": 0.9924
+  },
+  "best_params": {
+    "clf__subsample_freq": 1,
+    "clf__subsample": 0.8,
+    "clf__reg_lambda": 3,
+    "clf__num_leaves": 63,
+    "clf__n_estimators": 500,
+    "clf__min_child_samples": 10,
+    "clf__max_depth": 12,
+    "clf__learning_rate": 0.05,
+    "clf__colsample_bytree": 1.0
+  },
+  "feature_importance": {
+    "num__unhealthy_load": 0.4752,
+    "num__is_beverage": 0.0675,
+    "num__salt_100g": 0.0576,
+    "num__energy-kcal_100g": 0.0493,
+    "num__sugars_100g": 0.0394,
+    "num__fat_100g": 0.0339,
+    "num__fiber_carb_ratio": 0.0311,
+    "num__sugar_carb_ratio": 0.0293,
+    "num__protein_energy_ratio": 0.0292,
+    "num__saturated-fat_100g": 0.0291,
+    "num__carbohydrates_100g": 0.029,
+    "num__fiber_100g": 0.0257,
+    "num__healthy_load": 0.0249,
+    "num__proteins_100g": 0.0176,
+    "num__additives_n": 0.0156
+  }
+}
